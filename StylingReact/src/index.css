@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  background-color: black;
+  color: whitesmoke;
+}
+.welcome {
+  background-color: whitesmoke;
+  color: red;
+  padding: 10px;
+  border: 2px solid red;
+  text-align: center;
+}
